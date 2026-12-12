@@ -1,1 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Web Đầu Tiên</title>
+    <style>
+        /* CSS: Trang trí giao diện */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        header {
+            background-color: #2563eb;
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+        }
+        main {
+            flex: 1;
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        button {
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 1rem;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #1d4ed8;
+        }
+        footer {
+            background-color: #1f2937;
+            color: #9ca3af;
+            text-align: center;
+            padding: 1rem;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
 
+    <!-- HTML: Cấu trúc nội dung -->
+    <header>
+        <h1>Chào mừng đến với Website của tôi</h1>
+    </header>
+
+    <main>
+        <h2>Giới thiệu</h2>
+        <p id="text-content">Đây là một trang web đơn giản được tạo bằng HTML, CSS và JavaScript.</p>
+        <button onclick="thayDoiNoiDung()">Bấm vào đây để thử tương tác</button>
+    </main>
+
+    <footer>
+        <p>© 2026 Website của tôi. All rights reserved.</p>
+    </footer>
+
+    <!-- JavaScript: Xử lý tương tác -->
+    <script>
+        function thayDoiNoiDung() {
+            const p = document.getElementById("text-content");
+            p.innerHTML = "🎉 <strong>Chúc mừng!</strong> Bạn vừa kích hoạt thành công JavaScript trên trang web của mình.";
+            p.style.color = "#16a34a";
+        }
+    </script>
+
+</body>
+</html>
