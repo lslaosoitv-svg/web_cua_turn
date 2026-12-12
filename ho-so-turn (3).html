@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Giới thiệu về Turn</title>
+<title>Profile của Turn</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet" />
@@ -304,7 +304,7 @@
     </div>
     <div class="hint" id="avatarHint"></div>
   </div>
-  <div class="eyebrow reveal">kết nối · sáng tạo · quyết tâm </div>
+  <div class="eyebrow reveal">Khai phóng · Sáng tạo · Nhân bản </div>
   <h1 id="heroName" class="reveal"></h1>
   <div class="nick" id="heroNick"></div>
   <p class="tagline reveal" id="heroTag"></p>
@@ -366,7 +366,7 @@
 </main>
 
 <footer>
-  <div class="quote">STAY COOL · STAY MYSTERIOUS</div>
+  <div class="quote">Đẹp zai · Nhưng Ế-)))</div>
   <div>© <span id="year"></span> · Trang giới thiệu cá nhân</div>
 </footer>
 
@@ -407,10 +407,10 @@ const DATA = {
 
   /* ---- Thẻ thông tin cá nhân (tên / năm sinh / nơi ở / trường / lớp / khoa) ---- */
   info: [
-    { icon:"calendar", label:"Năm sinh", value:"2008" },
+    { icon:"calendar", label:"Năm sinh", value:"15-01-2008" },
     { icon:"pin",       label:"Nơi ở",   value:"ĐƠN DƯƠNG-LÂM ĐỒNG" },
     { icon:"school",    label:"Trường",  value:"ĐẠI HỌC ĐÀ LẠT" },
-    { icon:"class",     label:"Lớp",    value:"THK50SP" },
+    { icon:"class",     label:"Lớp",    value:"YOU" },
     { icon:"flask",     label:"Khoa",    value:"SƯ PHẠM" },
   ],
 
@@ -425,8 +425,8 @@ const DATA = {
 
   /* ---- Thế mạnh: level là điểm từ 0 → 100 ---- */
   strengths: [
-    { name:"Gì cũng chơi", level: 85 },
-    { name:"Giao tiếp, làm nhóm",       level: 78 },
+    { name:"Gì cũng chơi", level: 99 },
+    { name:"Giao tiếp, làm nhóm",       level: 88 },
     { name:"Kiên trì",         level: 90 },
     { name:"Linh hoạt, thích ứng nhanh", level: 82 },
   ],
@@ -515,7 +515,7 @@ function openInfo(){
 }
 function closeInfo(){
   infoSection.classList.remove('open');
-  infoToggle.textContent = '↧ XEM CHI TIẾT THÔNG TIN';
+  infoToggle.textContent = '↧ XEM THÔNG TIN CHI TIẾT';
 }
 infoToggle.addEventListener('click', () =>
   infoSection.classList.contains('open') ? closeInfo() : openInfo());
